@@ -57,7 +57,7 @@ tokio-util = "0.7"
 tracing = "0.1"
 tracing-core = "0.1"
 trie-db = "0.32"
-zstd = "0.13.4"
+zstd = "0.14.5"
 
 [dev-dependencies]
 opentelemetry_sdk = { version = "0.33.1", default-features = false, features = ["trace", "testing"] }
