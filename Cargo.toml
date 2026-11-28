@@ -56,7 +56,7 @@ tokio = { version = "1", features = ["rt-multi-thread", "time", "sync", "macros"
 tokio-util = "0.7"
 tracing = "0.1"
 tracing-core = "0.1"
-trie-db = "0.32"
+trie-db = "0.33"
 zstd = "0.13.4"
 
 [dev-dependencies]
